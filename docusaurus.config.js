@@ -6,7 +6,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'PlanoBase',
   tagline: 'Organiza os teus estudos. Planeia o teu sucesso.',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/planobase-logo.svg',
 
   future: {
     v4: true,
@@ -70,7 +70,7 @@ const config = {
         title: 'PlanoBase',
         logo: {
           alt: 'Logótipo PlanoBase',
-          src: 'img/logo.svg',
+          src: 'img/planobase-logo.svg',
         },
         items: [
           {
