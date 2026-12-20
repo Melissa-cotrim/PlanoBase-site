@@ -80,6 +80,11 @@ const config = {
             label: 'Documentação',
           },
           {
+            to: '/sobre',
+            label: 'Sobre',
+            position: 'left',
+          },
+          {
             to: '/blog',
             label: 'Blog',
             position: 'left',
